@@ -1,0 +1,6 @@
+{
+  "name": "Driver Alert Flashcard & Dashboard",
+  "description": "ระบบตรวจจับพฤติกรรมผู้ขับขี่และแจ้งเตือนอัจฉริยะแบบแบ่งระดับการเตือน พร้อมระบบการ์ดอินเตอร์แอคทีฟ (Flip Cards)",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
